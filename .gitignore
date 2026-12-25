@@ -1,0 +1,24 @@
+# Build output
+.build/
+build/
+*.app
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Editors and local tools
+.swiftpm/
+.vscode/
+.idea/
+.claude/
+xcuserdata/
+*.xcodeproj/
+*.swp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.p12
+*.key
